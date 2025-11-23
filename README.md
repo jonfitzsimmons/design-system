@@ -15,7 +15,15 @@ A reusable design system built with [Chakra UI](https://chakra-ui.com) and Next.
 
 ## 📦 Installation
 
-### For New Projects
+### Quick Setup in Cursor
+
+When starting a new project in Cursor, use this prompt:
+
+> **"Set up the design system from my GitHub repository `jonfitzsimmons/design-system`. Copy the theme configuration, design system components, and provider setup. Install the required dependencies and configure it for this project."**
+
+See [CURSOR_SETUP_PROMPT.md](./CURSOR_SETUP_PROMPT.md) for detailed instructions.
+
+### Manual Setup
 
 1. **Clone or copy this repository** into your new project
 2. **Install dependencies:**
